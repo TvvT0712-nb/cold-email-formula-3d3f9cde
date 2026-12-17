@@ -1,7 +1,7 @@
 """Write the cold-email formula entry text to the output directory.
 
-Single-file, deterministic, no network, no inputs: the judged artifact is
-the formula itself, held to the competition's 1000-character gate.
+Deterministic and offline: the judged artifact is the formula itself,
+held to the competition's 1000-character gate, revision after round 1.
 """
 
 import os
