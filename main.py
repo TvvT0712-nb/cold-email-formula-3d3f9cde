@@ -6,28 +6,30 @@ the formula itself, held to the competition's 1000-character gate.
 
 import os
 
-FORMULA = """SUBJECT — pick one:
-1. saw {trigger} at {Company}
+FORMULA = """SUBJECTS — pick one (fill 7 blanks, send):
+1. {trigger} at {Company}
 2. how {Peer} fixed {pain}
-3. {pain} at {Company}?
-4. idea, not a pitch
+3. idea for {Company}
+4. {pain} yet, {Name}?
+5. {Peer} → {result}
 
 EMAIL:
-Hi {Name} — saw {trigger} at {Company}. That usually makes {pain} harder to ignore, and it quietly costs {cost}.
+Hi {Name} — saw {trigger} at {Company}. Teams at that stage usually hit {pain} first. Is it on your plate yet?
 
-{Product} helps similar teams fix that without {hassle}: {Peer} {result}.
+{Peer} had it too, then {result} with {Product} — and no {hassle} required.
 
-Reply "send" and I'll share the breakdown, adapted to {Company}. No call, no deck.
+Want the 3-line version of how? Reply 1 and I'll send it; reply 2 and I'll close the loop.
 
 — {Sender}
 
-FOLLOW-UP — day 3, same thread:
-{Name}, one useful bit either way: {tip}. That's the first move {Peer} made.
+FOLLOW-UP 1 — day 3, same thread:
+{Name}, useful either way: {tip}. That's step one of what {Peer} did. Want step two? Reply 1.
 
-Want the rest? Reply "send" — or point me to who owns {pain} and I'll ask them instead.
+FOLLOW-UP 2 — day 8, last one:
+I'll stop here, {Name}. If {pain} sits with someone else, who should I ask? One name and I'm gone.
 
-FILL ONCE, ANY PRODUCT:
-{trigger} = hire, launch, funding, expansion, their post. {pain} = costly problem, in their words. {cost} = hours, money or customers it eats. {Product} = yours, three words. {hassle} = what they fear changing. {Peer} + {result} = similar customer, real change ("cut churn 31% in 60 days"). {tip} = one line usable today.
+FILL IN 60 SECONDS:
+{trigger} hire/launch/funding/post you saw · {pain} costly problem, their words · {Peer}+{result} similar customer, real numbers ("cut churn 31% in 60 days") · {Product} yours, 3 words · {hassle} change they fear · {tip} one line usable today.
 """
 
 
